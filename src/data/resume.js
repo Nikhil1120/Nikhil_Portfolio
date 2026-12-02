@@ -94,6 +94,16 @@ export const experiences = [
       'Building production-grade applications: React web frontends, cross-platform Android and iOS apps, and backends with Flask and Django REST APIs. I own AWS deployment and collaborate with teams to ship scalable, real-time solutions.',
     skills: ['React', 'Android & iOS', 'AWS', 'Flask', 'Django REST APIs', 'Full Stack'],
   },
+  {
+    company:'Cognizant Technology Solutions',
+    role: "Senior Process Executive",
+    duration: 'August 2026 – September 2026',
+    description: 
+    "Performed web scraping to extract required information from websites for operational processing, and  Organized, formatted and validated extracted records in Excel spreadsheets for submission through the Apple platforms, delivering 100% of mockups as polished production interfaces on schedule",
+    skills: ['Python', 'Web Scraping', 'Excel', 'Apple Platforms'],
+  },
+  
+ 
 ];
 
 export const internships = [
@@ -123,16 +133,23 @@ export const internships = [
 
 export const projects = [
   {
+    title: 'AI Code Reviewer',
+    description:
+      'Developed an AI-powered Code Review Platform using Next.js, TypeScript, FastAPI, and Google Gemini API to automate code analysis across multiple programming languages, including JavaScript, TypeScript, JSX/TSX, Python, Java, and C++. The platform provides real-time streamed reviews, identifies bugs, security vulnerabilities, performance issues, and coding standard violations, and generates actionable refactoring suggestions to improve code quality, readability, and maintainability. Integrated Firebase Authentication and Firestore for secure user authentication and data management, with multiple review modes tailored to different developer needs.',
+    skills: ['Python', 'Next.js', 'React js', 'Generative AI', 'Firebase', 'FastAPI', 'Vercel AI SDK'],
+    liveUrl: 'https://ai-code-reviewer-bfm7.onrender.com',
+  },
+  {
     title: 'Mini AI E-Commerce Store',
     description:
       'E-commerce store with role-based login for customers and admins. An AI chatbot powered by LLM and RAG answers user queries—available products, prices, and newly added items—so shoppers can find catalog details in natural language.',
-    liveUrl: 'https://mini-ai-e-commerce-application-bnmpf5vmx.vercel.app/',
+    
   },
   {
     title: 'AI-Powered Email Generator',
     description:
       'Full-stack app that generates professional emails with the Google Gemini API. Users describe purpose, choose tone and length, then copy or download as TXT/PDF.',
-    liveUrl: 'https://nikhil1120.github.io/AI-Email-Generator/',
+    liveUrl: 'https://ai-email-generator-mqdy.onrender.com',
   },
   {
     title: 'HOMi 365 — Society Management App',

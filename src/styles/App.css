@@ -119,6 +119,7 @@ section {
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   backdrop-filter: blur(18px);
+  margin-bottom: 20px;
 }
 
 .meta-text {

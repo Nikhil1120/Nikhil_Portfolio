@@ -9,7 +9,7 @@ const Experience = () => {
           <p className="eyebrow">Experience</p>
           <h2>Work experience</h2>
         </header>
-        <div className="timeline" data-aos="fade-up" data-aos-delay="80">
+        <div className="timeline"  data-aos-delay="80">
           {experiences.map((exp) => (
             <article key={exp.company} className="surface-card experience-card">
               <div className="experience-header">
